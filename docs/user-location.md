@@ -50,7 +50,7 @@ You can manually set the marker's position by providing the `location` prop. Thi
 |----------|------|-------------|
 | `tintColor` | `ColorValue` | Optional. The color of the marker (any React Native color value) |
 | `location` | `{ latitude: number, longitude: number, horizontalAccuracy?: number }` | Optional. Manually set the marker position. If omitted, uses device location |
-| `heading` | `{ direction: number, accuracy: number }` | Optional. The user's heading/compass direction, shown alongside a manual `location`. **Android only** — iOS ignores it, because MapLayr 0.15 offers no way to set a heading |
+| `heading` | `{ direction: number, accuracy: number }` | Optional. The user's heading/compass direction, shown alongside a manual `location`. **Android only** — iOS ignores it, because MapLayr for iOS offers no way to set a heading |
 
 ## Location Permissions
 

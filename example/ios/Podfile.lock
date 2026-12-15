@@ -3,7 +3,7 @@ PODS:
   - hermes-engine (250829098.0.16):
     - hermes-engine/Pre-built (= 250829098.0.16)
   - hermes-engine/Pre-built (250829098.0.16)
-  - MapLayr (0.15.0):
+  - MapLayr (0.16.1):
     - ZIPFoundation (~> 0.9.16)
   - RCTDeprecation (0.86.2)
   - RCTRequired (0.86.2)
@@ -1825,9 +1825,9 @@ PODS:
     - React-utils (= 0.86.2)
     - ReactNativeDependencies
   - ReactNativeDependencies (0.86.2)
-  - ReactNativeMapLayr (0.0.2):
+  - ReactNativeMapLayr (0.0.5):
     - hermes-engine
-    - MapLayr (= 0.15.0)
+    - MapLayr (= 0.16.1)
     - RCTRequired
     - RCTTypeSafety
     - React-Core
@@ -1876,7 +1876,7 @@ PODS:
 DEPENDENCIES:
   - FBLazyVector (from `../node_modules/react-native/Libraries/FBLazyVector`)
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
-  - MapLayr (from `https://github.com/attractions-io/maplayr-ios.git`, tag `v0.15`)
+  - MapLayr (from `https://github.com/attractions-io/maplayr-ios.git`, tag `v0.16.1`)
   - RCTDeprecation (from `../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation`)
   - RCTRequired (from `../node_modules/react-native/Libraries/Required`)
   - RCTSwiftUI (from `../node_modules/react-native/ReactApple/RCTSwiftUI`)
@@ -1966,7 +1966,7 @@ EXTERNAL SOURCES:
     :tag: hermes-v250829098.0.16
   MapLayr:
     :git: https://github.com/attractions-io/maplayr-ios.git
-    :tag: v0.15
+    :tag: v0.16.1
   RCTDeprecation:
     :path: "../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation"
   RCTRequired:
@@ -2121,12 +2121,12 @@ EXTERNAL SOURCES:
 CHECKOUT OPTIONS:
   MapLayr:
     :git: https://github.com/attractions-io/maplayr-ios.git
-    :tag: v0.15
+    :tag: v0.16.1
 
 SPEC CHECKSUMS:
   FBLazyVector: 3c3be9a019176b5699455f7f66c5444b78a411c6
   hermes-engine: 492f35ab448325fc1bf91ae671aa9efc88ea3e55
-  MapLayr: 3547ca651a2a1bb152e322aa1e70627f0fa23205
+  MapLayr: 53e8d7858ee55545315a66af2adefe65fd6f3c28
   RCTDeprecation: bccb6545c26db881ecddfd83a3f9ea82aba1605f
   RCTRequired: b2f74764d596fc0051f00fee94b49bf41a6f7f5a
   RCTSwiftUI: c6d6a31b849b9dfa64c33b55dc91ac15dd55774c
@@ -2199,11 +2199,11 @@ SPEC CHECKSUMS:
   ReactCodegen: 3bbb7de19774794a7428ef623a7b777106cf3737
   ReactCommon: 9002f006f571256348994183f7d4387aa7cf84e8
   ReactNativeDependencies: 2bd6854ade79bf1b60586d1ab7813a389df1b6bf
-  ReactNativeMapLayr: 6496b6660347eaf1eb5ea4aa234cfd7b90facf92
+  ReactNativeMapLayr: d238f1661a57e7b263b368ba31845a1615971598
   RNPermissions: d1ec94a1c2342475b4d744c9104b0604d716b41f
   Yoga: 9891cfb1c680f64de9c41b09e7453dea33454d2b
   ZIPFoundation: b8c29ea7ae353b309bc810586181fd073cb3312c
 
-PODFILE CHECKSUM: 8b1c7769a86ba0ee463a67566ff2dabed35005ae
+PODFILE CHECKSUM: abfe5b1383da11b57017c51e130d76b8a1e38447
 
 COCOAPODS: 1.15.2

@@ -75,7 +75,7 @@ target 'YourAppName' do
   use_frameworks!
   
   # MapLayr iOS SDK dependency (required)
-  pod 'MapLayr', :git => 'https://github.com/attractions-io/maplayr-ios.git', :tag => 'v0.15'
+  pod 'MapLayr', :git => 'https://github.com/attractions-io/maplayr-ios.git', :tag => 'v0.16.1'
   
   # ... rest of your configuration
 end

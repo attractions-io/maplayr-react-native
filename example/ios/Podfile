@@ -36,7 +36,7 @@ target 'MaplayrExample' do
   ])
 
   # MapLayr dependency from GitHub
-  pod 'MapLayr', :git => 'https://github.com/attractions-io/maplayr-ios.git', :tag => 'v0.15'
+  pod 'MapLayr', :git => 'https://github.com/attractions-io/maplayr-ios.git', :tag => 'v0.16.1'
 
   post_install do |installer|
     react_native_post_install(
